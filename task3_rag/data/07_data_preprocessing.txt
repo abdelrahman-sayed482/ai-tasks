@@ -1,0 +1,2 @@
+Data Preprocessing
+Real-world data is messy, so preprocessing comes before modeling. Handle missing values by dropping rows or imputing with the mean, median or most frequent value. Encode categorical variables with one-hot encoding or label encoding. Scale numeric features with standardization (zero mean, unit variance) or min-max normalization, which matters for distance-based models like KNN and for neural networks. Remove duplicates and fix wrong data types. Always fit the scaler on the training set only and then apply it to the test set to avoid data leakage.
