@@ -1,0 +1,2 @@
+Unsupervised Learning
+Unsupervised learning works on data without labels. The goal is to discover hidden structure. Clustering groups similar items together; K-Means is the most popular clustering algorithm and requires choosing the number of clusters k in advance. Dimensionality reduction, such as PCA (Principal Component Analysis), compresses many features into fewer ones while keeping most of the variance, which helps visualization and speeds up training. Anomaly detection finds rare items that differ from the majority, for example fraud detection.
