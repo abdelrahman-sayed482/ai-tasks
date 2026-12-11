@@ -12,7 +12,7 @@ def respond(message, history, request: gr.Request):
 
 demo = gr.ChatInterface(
     fn=respond,
-    type="messages",
+   
     title="📖 ML Study RAG Assistant",
     description="بيجاوب من قاعدة معرفة عن أساسيات Machine Learning فقط، ولو الإجابة مش موجودة هيقولك.",
     examples=["ما الفرق بين precision و recall؟", "How do I reduce overfitting?",
