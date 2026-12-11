@@ -1,2 +1,10 @@
 gradio
 groq
+pydantic
+langchain-core
+langchain-text-splitters
+langchain-huggingface
+langchain-chroma
+langchain-groq
+sentence-transformers
+pysqlite3-binary
